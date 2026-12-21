@@ -1,0 +1,153 @@
+{
+  "models": [
+    {
+      "name": "bear1.glb",
+      "original": 2570656,
+      "optimized": 338160,
+      "cold_bytes": 1005841,
+      "animations": 0
+    },
+    {
+      "name": "bear2.glb",
+      "original": 2570580,
+      "optimized": 338084,
+      "cold_bytes": 1005765,
+      "animations": 0
+    },
+    {
+      "name": "bear3.glb",
+      "original": 5295316,
+      "optimized": 625508,
+      "cold_bytes": 2589391,
+      "animations": 0
+    },
+    {
+      "name": "bear4.glb",
+      "original": 4719440,
+      "optimized": 544944,
+      "cold_bytes": 2323743,
+      "animations": 0
+    },
+    {
+      "name": "condor1.glb",
+      "original": 3016096,
+      "optimized": 342204,
+      "cold_bytes": 1149939,
+      "animations": 0
+    },
+    {
+      "name": "condor2.glb",
+      "original": 3016720,
+      "optimized": 342820,
+      "cold_bytes": 1150555,
+      "animations": 0
+    },
+    {
+      "name": "condor3.glb",
+      "original": 3016656,
+      "optimized": 342760,
+      "cold_bytes": 1150495,
+      "animations": 0
+    },
+    {
+      "name": "llama1.glb",
+      "original": 2781580,
+      "optimized": 338652,
+      "cold_bytes": 1068992,
+      "animations": 0
+    },
+    {
+      "name": "llama2.glb",
+      "original": 3434740,
+      "optimized": 423552,
+      "cold_bytes": 1342913,
+      "animations": 0
+    },
+    {
+      "name": "llama3.glb",
+      "original": 3436876,
+      "optimized": 425688,
+      "cold_bytes": 1345049,
+      "animations": 0
+    },
+    {
+      "name": "llama4.glb",
+      "original": 3437816,
+      "optimized": 426636,
+      "cold_bytes": 1345997,
+      "animations": 0
+    },
+    {
+      "name": "llama5.glb",
+      "original": 3437208,
+      "optimized": 426020,
+      "cold_bytes": 1345381,
+      "animations": 0
+    }
+  ],
+  "original_bytes": 40733684,
+  "optimized_total_bytes": 7373928,
+  "unique_texture_count": 10,
+  "texture_variants": [
+    {
+      "file": "5235c76dc83c430d088c7f5a.jpg",
+      "original": 609955,
+      "optimized": 172451,
+      "psnr_db": 49.9
+    },
+    {
+      "file": "f0cb5dd196a576a309fa341e.jpg",
+      "original": 867798,
+      "optimized": 287048,
+      "psnr_db": 46.69
+    },
+    {
+      "file": "16c1aade8c612b42d09d11a2.jpg",
+      "original": 413105,
+      "optimized": 124060,
+      "psnr_db": 51.43
+    },
+    {
+      "file": "69e5b828fb9d287c943d6a29.jpg",
+      "original": 341438,
+      "optimized": 84122,
+      "psnr_db": 52.81
+    },
+    {
+      "file": "33ef08bd166f33fcfbcda3cb.jpg",
+      "original": 1279279,
+      "optimized": 825662,
+      "psnr_db": 46.34
+    },
+    {
+      "file": "e7bf3b19b81500fc2ca713ea.jpg",
+      "original": 568207,
+      "optimized": 189021,
+      "psnr_db": 48.49
+    },
+    {
+      "file": "5252a9db71eea5ee13f056c8.jpg",
+      "original": 507531,
+      "optimized": 220495,
+      "psnr_db": 46.78
+    },
+    {
+      "file": "61fed31d5b8b632ab33ebf09.jpg",
+      "original": 495264,
+      "optimized": 185084,
+      "psnr_db": 48.91
+    },
+    {
+      "file": "fc67813a5dfa0b0ecc25df0a.jpg",
+      "original": 782833,
+      "optimized": 224176,
+      "psnr_db": 48.32
+    },
+    {
+      "file": "30eac5128168d322caa599b4.jpg",
+      "original": 551868,
+      "optimized": 146781,
+      "psnr_db": 50.64
+    }
+  ]
+}
